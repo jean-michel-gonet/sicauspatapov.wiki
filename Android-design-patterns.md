@@ -1,2 +1,2 @@
-- Asking for permissions
+- [[Asking for permissions in Android|Asking-for-permissions-in-Android]]
 - Camera 2 preview
