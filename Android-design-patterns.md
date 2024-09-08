@@ -1,0 +1,2 @@
+- Asking for permissions
+- Camera 2 preview
